@@ -88558,5 +88558,29 @@
   "dataEntrega": "02/12/2026 18:00",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399858&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "EGAF11",
+  "cnpj": "41224330000148",
+  "id": "1400938",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/10/2026",
+  "dataEntrega": "03/12/2026 18:47",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1400938&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RBIR11",
+  "cnpj": "31161410000148",
+  "id": "1400889",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "03/12/2026",
+  "dataEntrega": "03/12/2026 18:35",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1400889&cvm=true",
+  "arquivo": null
  }
 ]
