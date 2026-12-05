@@ -88594,5 +88594,101 @@
   "dataEntrega": "04/12/2026 09:54",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1401255&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "DVFF11",
+  "cnpj": "39863059000149",
+  "id": "1402470",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/10/2026",
+  "dataEntrega": "04/12/2026 18:40",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402470&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FAMB11",
+  "cnpj": "05562312000102",
+  "id": "1402681",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "31/10/2026",
+  "dataEntrega": "04/12/2026 20:16",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402681&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FCFL11",
+  "cnpj": "11602654000101",
+  "id": "1402529",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "04/12/2026",
+  "dataEntrega": "04/12/2026 19:11",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402529&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FLCR11",
+  "cnpj": "33884145000151",
+  "id": "1402481",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/10/2026",
+  "dataEntrega": "04/12/2026 18:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402481&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HOFC11",
+  "cnpj": "31894369000119",
+  "id": "1402408",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "31/10/2026",
+  "dataEntrega": "04/12/2026 18:12",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402408&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HOFC11",
+  "cnpj": "31894369000119",
+  "id": "1402406",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/09/2026",
+  "dataEntrega": "04/12/2026 18:10",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402406&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "TRBL11",
+  "cnpj": "16671412000193",
+  "id": "1402411",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "04/12/2026",
+  "dataEntrega": "04/12/2026 18:15",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402411&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "TRXF11",
+  "cnpj": "28548288000152",
+  "id": "1402479",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "04/12/2026 18:47",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402479&cvm=true",
+  "arquivo": null
  }
 ]
