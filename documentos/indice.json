@@ -88690,5 +88690,17 @@
   "dataEntrega": "04/12/2026 18:47",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402479&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BTAG11",
+  "cnpj": "40771109000147",
+  "id": "1402779",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "07/12/2026 09:28",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402779&cvm=true",
+  "arquivo": null
  }
 ]
