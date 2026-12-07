@@ -88702,5 +88702,41 @@
   "dataEntrega": "07/12/2026 09:28",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402779&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "TRBL11",
+  "cnpj": "16671412000193",
+  "id": "1403569",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "07/12/2026",
+  "dataEntrega": "07/12/2026 18:24",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1403569&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VCRA11",
+  "cnpj": "42502827000143",
+  "id": "1403503",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "07/12/2026 18:00",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1403503&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VSHO11",
+  "cnpj": "23740595000117",
+  "id": "1403584",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "07/12/2026 18:31",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1403584&cvm=true",
+  "arquivo": null
  }
 ]
