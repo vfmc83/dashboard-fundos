@@ -89146,5 +89146,29 @@
   "dataEntrega": "08/12/2026 18:30",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1405062&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "CPSH11",
+  "cnpj": "47896665000199",
+  "id": "1405273",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "08/12/2026",
+  "dataEntrega": "08/12/2026 20:32",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1405273&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RECR11",
+  "cnpj": "28152272000126",
+  "id": "1405365",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "08/12/2026",
+  "dataEntrega": "08/12/2026 23:25",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1405365&cvm=true",
+  "arquivo": null
  }
 ]
