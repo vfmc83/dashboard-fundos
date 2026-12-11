@@ -89746,5 +89746,113 @@
   "dataEntrega": "10/12/2026 18:29",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407709&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BNFS11",
+  "cnpj": "15570431000160",
+  "id": "1407697",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "10/12/2026 18:22",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407697&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HGLG11",
+  "cnpj": "11728688000147",
+  "id": "1407780",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "10/12/2026",
+  "dataEntrega": "10/12/2026 19:18",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407780&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "KNHY11",
+  "cnpj": "30130708000128",
+  "id": "1407675",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "10/12/2026 18:09",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407675&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "KNIP11",
+  "cnpj": "24960430000113",
+  "id": "1407676",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "10/12/2026 18:10",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407676&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "KNSC11",
+  "cnpj": "35864448000138",
+  "id": "1407678",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "10/12/2026 18:11",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407678&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "LVBI11",
+  "cnpj": "30629603000118",
+  "id": "1407779",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "10/12/2026",
+  "dataEntrega": "10/12/2026 19:18",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407779&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "LVBI11",
+  "cnpj": "30629603000118",
+  "id": "1407737",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "10/12/2026",
+  "dataEntrega": "10/12/2026 18:58",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407737&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RBVA11",
+  "cnpj": "15576907000170",
+  "id": "1406802",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "10/12/2026",
+  "dataEntrega": "10/12/2026 09:47",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1406802&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "TEPP11",
+  "cnpj": "26681370000125",
+  "id": "1407699",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "10/12/2026",
+  "dataEntrega": "10/12/2026 18:22",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407699&cvm=true",
+  "arquivo": null
  }
 ]
