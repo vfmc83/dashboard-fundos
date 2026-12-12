@@ -89854,5 +89854,113 @@
   "dataEntrega": "10/12/2026 18:22",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1407699&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "AAZQ11",
+  "cnpj": "44625826000111",
+  "id": "1408932",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "11/12/2026 19:00",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408932&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "AIEC11",
+  "cnpj": "35765826000126",
+  "id": "1408058",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "11/12/2026 09:45",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408058&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FAED11",
+  "cnpj": "11179118000145",
+  "id": "1409423",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 21:25",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409423&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "GARE11",
+  "cnpj": "37295919000160",
+  "id": "1409006",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 19:18",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409006&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HGRU11",
+  "cnpj": "29641226000153",
+  "id": "1408940",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 19:08",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408940&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "OUJP11",
+  "cnpj": "26091656000150",
+  "id": "1409040",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 20:00",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409040&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "URPR11",
+  "cnpj": "34508872000187",
+  "id": "1408906",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 18:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408906&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VGHF11",
+  "cnpj": "36771692000119",
+  "id": "1408987",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "31/10/2026",
+  "dataEntrega": "11/12/2026 19:09",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408987&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "ZAGH11",
+  "cnpj": "45188066000195",
+  "id": "1408905",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "11/12/2026",
+  "dataEntrega": "11/12/2026 18:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408905&cvm=true",
+  "arquivo": null
  }
 ]
