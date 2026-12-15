@@ -90130,5 +90130,53 @@
   "dataEntrega": "14/12/2026 20:20",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411490&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "CYCR11",
+  "cnpj": "36501233000115",
+  "id": "1411940",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 09:37",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411940&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HGLG11",
+  "cnpj": "11728688000147",
+  "id": "1411895",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "14/12/2026",
+  "dataEntrega": "15/12/2026 08:15",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411895&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "LVBI11",
+  "cnpj": "30629603000118",
+  "id": "1411893",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "14/12/2026",
+  "dataEntrega": "15/12/2026 08:14",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411893&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RCRB11",
+  "cnpj": "03683056000186",
+  "id": "1411945",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 09:44",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411945&cvm=true",
+  "arquivo": null
  }
 ]
