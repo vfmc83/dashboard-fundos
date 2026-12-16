@@ -90274,5 +90274,29 @@
   "dataEntrega": "15/12/2026 19:46",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413727&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BBFO11",
+  "cnpj": "37180091000102",
+  "id": "1414227",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "16/12/2026 14:07",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414227&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "SEQR11",
+  "cnpj": "09517273000182",
+  "id": "1414097",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "16/12/2026",
+  "dataEntrega": "16/12/2026 09:40",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414097&cvm=true",
+  "arquivo": null
  }
 ]
