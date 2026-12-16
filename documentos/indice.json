@@ -90178,5 +90178,101 @@
   "dataEntrega": "15/12/2026 09:44",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1411945&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BCIA11",
+  "cnpj": "20216935000117",
+  "id": "1413503",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 18:21",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413503&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "CPSH11",
+  "cnpj": "47896665000199",
+  "id": "1413536",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "15/12/2026",
+  "dataEntrega": "15/12/2026 18:35",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413536&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "CPTS11",
+  "cnpj": "18979895000113",
+  "id": "1413543",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "15/12/2026",
+  "dataEntrega": "15/12/2026 18:36",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413543&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "PLCA11",
+  "cnpj": "41272747000186",
+  "id": "1413822",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 19:59",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413822&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RBFM11",
+  "cnpj": "17329029000114",
+  "id": "1413817",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 19:54",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413817&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RZAK11",
+  "cnpj": "36642219000131",
+  "id": "1413555",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 18:45",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413555&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RZLC11",
+  "cnpj": "56212023000114",
+  "id": "1413568",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 18:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413568&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VCRR11",
+  "cnpj": "40041723000153",
+  "id": "1413727",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "15/12/2026 19:46",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1413727&cvm=true",
+  "arquivo": null
  }
 ]
