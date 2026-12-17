@@ -90418,5 +90418,53 @@
   "dataEntrega": "16/12/2026 19:19",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414657&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BTAL11",
+  "cnpj": "36642244000115",
+  "id": "1414844",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "17/12/2026 10:22",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414844&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "IAAG11",
+  "cnpj": "42692399000169",
+  "id": "1414813",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "17/12/2026 08:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414813&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RBVA11",
+  "cnpj": "15576907000170",
+  "id": "1414814",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "17/12/2026 08:50",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414814&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "SHPH11",
+  "cnpj": "03507519000159",
+  "id": "1414815",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "17/12/2026 08:52",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414815&cvm=true",
+  "arquivo": null
  }
 ]
