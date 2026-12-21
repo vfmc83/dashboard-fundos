@@ -90970,5 +90970,77 @@
   "dataEntrega": "21/12/2026 12:00",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417268&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BBGO11",
+  "cnpj": "42592257000120",
+  "id": "1417910",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 17:29",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417910&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FIIP11",
+  "cnpj": "08696175000197",
+  "id": "1417974",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 18:04",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417974&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "OUJP11",
+  "cnpj": "26091656000150",
+  "id": "1417859",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "21/12/2026",
+  "dataEntrega": "21/12/2026 17:28",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417859&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "TRBL11",
+  "cnpj": "16671412000193",
+  "id": "1417926",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 17:40",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417926&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VRTA11",
+  "cnpj": "11664201000100",
+  "id": "1417948",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 17:57",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417948&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "VRTM11",
+  "cnpj": "51870412000113",
+  "id": "1417951",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 17:59",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417951&cvm=true",
+  "arquivo": null
  }
 ]
