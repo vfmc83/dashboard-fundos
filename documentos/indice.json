@@ -90886,5 +90886,89 @@
   "dataEntrega": "18/12/2026 19:27",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1416491&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BTRA11",
+  "cnpj": "41076607000132",
+  "id": "1416835",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "21/12/2026",
+  "dataEntrega": "21/12/2026 10:20",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1416835&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "INLG11",
+  "cnpj": "34598181000111",
+  "id": "1416713",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 09:11",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1416713&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "LSAG11",
+  "cnpj": "42592476000109",
+  "id": "1417257",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 11:56",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417257&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "PORD11",
+  "cnpj": "17156502000109",
+  "id": "1417175",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 11:18",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417175&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RZAG11",
+  "cnpj": "40413979000144",
+  "id": "1417256",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 11:55",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417256&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RZTR11",
+  "cnpj": "36501128000186",
+  "id": "1417474",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 13:31",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417474&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "WHGR11",
+  "cnpj": "41256643000188",
+  "id": "1417268",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "21/12/2026 12:00",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417268&cvm=true",
+  "arquivo": null
  }
 ]
