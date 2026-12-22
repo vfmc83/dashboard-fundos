@@ -91186,5 +91186,101 @@
   "dataEntrega": "21/12/2026 19:05",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418082&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "AIEC11",
+  "cnpj": "35765826000126",
+  "id": "1418414",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "22/12/2026",
+  "dataEntrega": "22/12/2026 09:29",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418414&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "AIEC11",
+  "cnpj": "35765826000126",
+  "id": "1418410",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "22/12/2026",
+  "dataEntrega": "22/12/2026 09:27",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418410&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "BRCO11",
+  "cnpj": "20748515000181",
+  "id": "1418401",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "22/12/2026 08:46",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418401&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "BROF11",
+  "cnpj": "48978859000104",
+  "id": "1418590",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "22/12/2026 15:42",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418590&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HGRU11",
+  "cnpj": "29641226000153",
+  "id": "1418395",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "22/12/2026",
+  "dataEntrega": "22/12/2026 06:27",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418395&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "JSAF11",
+  "cnpj": "42085661000107",
+  "id": "1418416",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "22/12/2026 09:32",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418416&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "MANA11",
+  "cnpj": "42888583000189",
+  "id": "1418404",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "22/12/2026 08:59",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418404&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "XPIN11",
+  "cnpj": "28516325000140",
+  "id": "1418556",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "22/12/2026 15:11",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418556&cvm=true",
+  "arquivo": null
  }
 ]
