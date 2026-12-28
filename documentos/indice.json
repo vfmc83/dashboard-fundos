@@ -91918,5 +91918,17 @@
   "dataEntrega": "24/12/2026 09:05",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1420656&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "AIEC11",
+  "cnpj": "35765826000126",
+  "id": "1421114",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "28/12/2026",
+  "dataEntrega": "28/12/2026 09:48",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1421114&cvm=true",
+  "arquivo": null
  }
 ]
