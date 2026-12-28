@@ -91930,5 +91930,17 @@
   "dataEntrega": "28/12/2026 09:48",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1421114&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "HGLG11",
+  "cnpj": "11728688000147",
+  "id": "1421294",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/10/2026",
+  "dataEntrega": "28/12/2026 14:44",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1421294&cvm=true",
+  "arquivo": null
  }
 ]

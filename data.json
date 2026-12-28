@@ -320,24 +320,24 @@
    "analise": "Negocia a 0.80x o valor patrimonial — prêmio de 0% frente à mediana do segmento (0.80). Dividend yield (12m) de 6.7%, abaixo da mediana dos pares (11.2%); supera 6% do segmento. Retorno de 44.8% em 12 meses (top 4% do segmento). Liquidez média (~R$ 1.7 mi/dia). Cotação a 98% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de maio/2026: Arch Edifícios Corporativos FII (AIEC11, ex-Autonomy), FII de lajes corporativas em recuperação. Distribuição de R$ 0,34/cota. O portfólio atingiu ~92% de ocupação, mas com parte relevante dos novos contratos ainda em carência/desconto de 1º ano — a receita plena desses contratos ainda não se reflete no resultado. Fonte: Relatório Gerencial Arch, ref. maio/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: vacância deverá atingir 79%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "pontos_atencao": "Indicadores de atenção no relatório: vacância deverá atingir 79%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Fato relevante (28/12/2026): ...sa ser deliberada a potencial liquidação do Fundo, com a consequente amortização dos recursos aos Cotistas. Como alternativa a liquidação, os recursos serão destinados... Fato relevante (22/12/2026): ...a ser deliberada a potencial liquidação do Fundo, com a consequente amortização dos recursos aos Cotistas. Como alternativa a liquidação, os recursos serão destinados à...",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 4824987,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "18/09/2026",
-     "risco": false,
-     "resumo": "FATO RELEVANTE ARCH EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO – FII – RESPONSABILIDADE LIMITADA CNPJ/MF nº 35.765.826/0001-26 (“Fundo”) APEX DISTRIBUIDORA DE TÍTU"
+     "data": "28/12/2026",
+     "risco": true,
+     "resumo": "...sa ser deliberada a potencial liquidação do Fundo, com a consequente amortização dos recursos aos Cotistas. Como alternativa a liquidação, os recursos serão destinados..."
     },
     {
-     "data": "27/04/2026",
-     "risco": false,
-     "resumo": "FATO RELEVANTE ARCH EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO – RESPONSABILIDADE LIMITADA CNPJ nº 35.765.826/0001-26 Código ISIN: BRAIECCTF009 Código de negociação"
+     "data": "22/12/2026",
+     "risco": true,
+     "resumo": "...a ser deliberada a potencial liquidação do Fundo, com a consequente amortização dos recursos aos Cotistas. Como alternativa a liquidação, os recursos serão destinados à..."
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1408058|fr:1324282+1170646"
+   "fr_count_90d": 3,
+   "sinais_id": "1408058|fr:1421114+1418414"
   },
   {
    "ticker": "AJFI11",
@@ -375,7 +375,7 @@
    "analise": "Negocia a 0.76x o valor patrimonial — desconto de 5% frente à mediana do segmento (0.80). Dividend yield (12m) de 7.2%, abaixo da mediana dos pares (11.2%); supera 10% do segmento. Retorno de 25.0% em 12 meses (top 15% do segmento). Liquidez média (~R$ 1.0 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de abril/2026: AJ Malls FII (AJFI11, gestão Capitânia), FII de shopping centers (participações), ativos de ~R$ 358 mi. Distribuição de R$ 0,05/cota, com dividend yield de 7,4% a.a. Ocupação de 100%. Fonte: Relatório Mensal Capitânia, ref. abril/2026.",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "pontos_atencao": "Indicadores de atenção no relatório: vendas mesmas lojas (SSS) de 4,3%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 33625978,
    "cotacao_em": "2026-12-25",
@@ -392,7 +392,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1395924|fr:1087802+1087793"
+   "sinais_id": "1420563|fr:1087802+1087793"
   },
   {
    "ticker": "ALZC11",
@@ -428,9 +428,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Alianza Investimentos, administrado por BTG Pactual. Patrimônio de R$ 183 mi, liquidez baixa (~R$ 0.3 mi/dia).",
    "analise": "Negocia a 0.80x o valor patrimonial — desconto de 10% frente à mediana do segmento (0.88). Dividend yield (12m) de 16.1%, acima da mediana dos pares (14.5%); supera 77% do segmento. Retorno de 4.1% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.3 mi/dia). Cotação a 98% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuição de R$ 0,09; dividend yield de 15,8%; IPCA + 5%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuição de R$ 0,095; dividend yield de 17,7%; IPCA + 5%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1390987|fr:1399171+1226790",
+   "analise_qual_id": "1417989|fr:1399171+1226790",
    "cotas": 19514366,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -822,9 +822,9 @@
    "descricao": "Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Gerido pela BB Asset Management — maior asset do país, do Banco do Brasil, administrado por BB Asset Management. Patrimônio de R$ 373 mi, liquidez baixa (~R$ 0.5 mi/dia).",
    "analise": "Negocia a 0.73x o valor patrimonial — desconto de 14% frente à mediana do segmento (0.84). Dividend yield (12m) de 15.9%, abaixo da mediana dos pares (16.7%); supera 32% do segmento. Retorno de 17.8% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.5 mi/dia). Cotação a 88% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: dividend yield atingiu 1,28%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: dividend yield atingiu 1,30%; IPCA + 8%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1395951|fr:812374+741394",
+   "analise_qual_id": "1417910|fr:812374+741394",
    "cotas": 4005164,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -1241,9 +1241,9 @@
    "descricao": "Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Gerido pela Patria — gestora global de ativos alternativos, administrado por BTG Pactual. Patrimônio de R$ 203 mi, liquidez baixa (~R$ 0.5 mi/dia).",
    "analise": "Negocia a 0.78x o valor patrimonial — desconto de 3% frente à mediana do segmento (0.80). Dividend yield (12m) de 6.6%, abaixo da mediana dos pares (11.2%); supera 5% do segmento. Retorno de 13.5% em 12 meses (top 46% do segmento). Liquidez baixa (~R$ 0.5 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: distribuído foi de R$ 0,55; IPCA + 9,8%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: distribuído foi de R$ 0,55; IPCA + 9,8%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Fato relevante (14/08/2026): ...poderá resultar na posterior liquidação do Fundo, observados os procedimentos previstos no Regulamento do Fundo e na regulamentação aplicável. A Administradora e as Co...",
-   "analise_qual_id": "1396952|fr:1301491+1294574",
+   "analise_qual_id": "1420094|fr:1301491+1294574",
    "cotas": 1600000.0,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -1403,19 +1403,19 @@
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Agência Bancária, que detém imóveis físicos para geração de renda por aluguel. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
-   "analise_qual_id": "1407697|fr:1377248+1362928",
+   "analise_qual_id": "1407697|fr:1418930+1377248",
    "cotas": 700000,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "22/12/2026",
+     "risco": false,
+     "resumo": "BANRISUL NOVAS FRONTEIRAS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA CNPJ N.º 15.570.431/0001-60 (“Fundo”) FATO RELEVANTE A OLIVEIRA TRUST DISTRIBUIDORA DE TÍTU"
+    },
+    {
      "data": "11/11/2026",
      "risco": false,
      "resumo": "BANRISUL NOVAS FRONTEIRAS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA CNPJ N.º 15.570.431/0001-60 FATO RELEVANTE A OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES"
-    },
-    {
-     "data": "29/10/2026",
-     "risco": false,
-     "resumo": "BANRISUL NOVAS FRONTEIRAS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA CNPJ N.º 15.570.431/0001-60 (“Fundo”) FATO RELEVANTE A OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULO"
     }
    ],
    "fr_count_90d": 4
@@ -1556,24 +1556,24 @@
    "analise": "Negocia a 0.98x o valor patrimonial — prêmio de 22% frente à mediana do segmento (0.80). Dividend yield (12m) de 9.6%, abaixo da mediana dos pares (11.2%); supera 30% do segmento. Retorno de 15.3% em 12 meses (top 39% do segmento). Liquidez alta (~R$ 7.7 mi/dia). Cotação a 94% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de maio/2026: Bresco Logística FII (BRCO11), portfólio logístico de alto padrão com inquilinos de grau de investimento, PL ~R$ 2,1 bi. Distribuição de R$ 0,95/cota no mês e dividend yield de ~9,6% a.a. sobre a cota de fechamento. Vacância física de ~5,1% e LTV de 12,0% (alavancagem moderada). Fonte: Relatório Gerencial Bresco, ref. maio/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: Vacância 0%; LTV: 12,1%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
+   "pontos_atencao": "Indicadores de atenção no relatório: Vacância 0%; LTV: 12,2%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 18021303,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "21/12/2026",
+     "risco": false,
+     "resumo": "BRESCO LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ/MF nº 20.748.515/0001-81 Código de Negociação na B3: “BRCO11” Fato Relevante – Aditivo do Contrato"
+    },
+    {
      "data": "17/12/2026",
      "risco": false,
      "resumo": "BRESCO LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ/ME nº 20.748.515/0001-81 Código de Negociação na B3: “BRCO11” Fato Relevante – Aditivo do Contrato"
-    },
-    {
-     "data": "17/08/2026",
-     "risco": false,
-     "resumo": "BRESCO LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ/MF nº 20.748.515/0001-81 Código de Negociação na B3: “BRCO11” Fato Relevante – Contrato de Locação"
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1389391|fr:1415205+1295268"
+   "fr_count_90d": 2,
+   "sinais_id": "1418401|fr:1417981+1415205"
   },
   {
    "ticker": "BRCR11",
@@ -1717,7 +1717,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1389413|fr:1153873+946186"
+   "sinais_id": "1418590|fr:1153873+946186"
   },
   {
    "ticker": "BSLT11",
@@ -2172,9 +2172,9 @@
    "descricao": "Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Gerido pela Canuma Capital, administrado por BTG Pactual. Patrimônio de R$ 724 mi, liquidez baixa (~R$ 0.4 mi/dia).",
    "analise": "Negocia a 0.81x o valor patrimonial — desconto de 6% frente à mediana do segmento (0.86). Dividend yield (12m) de 11.8%, abaixo da mediana dos pares (14.3%); supera 7% do segmento. Retorno de 11.9% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.4 mi/dia). Cotação a 96% da máxima de 52 semanas. Base comparativa: 16 pares do segmento Gestão ativa. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: decisões de alocação do gestor, maior giro e volatilidade. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Indicadores extraídos: distribuiu R$ 0,086; CDI+ 2,6%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 22/12/2026 — Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Indicadores extraídos: distribuiu R$ 0,086; CDI+ 2,6%. Fonte: relatório no Fundos.NET, ref. 22/12/2026. (Resumo automático.)",
    "pontos_atencao": "decisões de alocação do gestor, maior giro e volatilidade. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1397579|fr:1363359+1302554",
+   "analise_qual_id": "1418871|fr:1363359+1302554",
    "cotas": 67797053,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 1,
@@ -2532,7 +2532,7 @@
    "analise": "Negocia a 0.86x o valor patrimonial — prêmio de 8% frente à mediana do segmento (0.80). Dividend yield (12m) de 13.3%, acima da mediana dos pares (11.2%); supera 72% do segmento. Retorno de 15.4% em 12 meses (top 38% do segmento). Liquidez alta (~R$ 3.9 mi/dia). Cotação a 95% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026: Capitânia Shoppings FII (CPSH11), FII de participações em shopping centers (ex.: Iguatemi Alpha), ABL própria de ~36 mil m², gestão Capitânia. Distribuição de R$ 0,11/cota no mês, com dividend yield de 13,31% a.a. Ocupação de 100%. Opera com alavancagem. Fonte: Relatório Mensal Capitânia, ref. abril/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (set/26, %; alavancagem segue em 7,1%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
+   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (out/26, %; SSS de 6,8%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 123163844,
    "cotacao_em": "2026-12-25",
@@ -2549,7 +2549,7 @@
     }
    ],
    "fr_count_90d": 2,
-   "sinais_id": "1395487|fr:1413536+1405273"
+   "sinais_id": "1419320|fr:1413536+1405273"
   },
   {
    "ticker": "CPTI11",
@@ -2748,24 +2748,24 @@
    "analise": "Negocia a 1.05x o valor patrimonial — prêmio de 31% frente à mediana do segmento (0.80). Dividend yield (12m) de 10.6%, abaixo da mediana dos pares (11.2%); supera 44% do segmento. Retorno de 9.3% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 4.6 mi/dia). Cotação a 97% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026: Capitânia Renda Urbana FII (CPUR11), FII de renda urbana (gestão Capitânia), PL ~R$ 656 mi. Distribuição de R$ 0,059/cota no mês, equivalente a um dividend yield de ~7,0% a.a. A gestão está em tratativas para aquisição de novos ativos (reposição/reciclagem de portfólio). Fonte: Relatório Mensal Capitânia, ref. abril/2026.",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
+   "pontos_atencao": "Indicadores de atenção no relatório: ocupação física de 99 ,8%; alavancagem caiu de 38 ,3%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 67825745,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "21/12/2026",
+     "risco": false,
+     "resumo": "BTG Pactual btgpactual.com CLASSE ÚNICA DO CAPITANIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ nº 34.691.520/0001-00 (“Classe”) FATO REL"
+    },
+    {
      "data": "29/09/2026",
      "risco": false,
      "resumo": "1 FATO RELEVANTE: 13ª (DÉCIMA TERCEIRA) EMISSÃO DE COTAS DA CLASSE ÚNICA DO CAPITÂNIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA A BTG PACTUAL SERVI"
-    },
-    {
-     "data": "10/07/2026",
-     "risco": false,
-     "resumo": "BTG Pactual btgpactual.com CLASSE ÚNICA DO CAPITANIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ nº 34.691.520/0001-00 (“Classe”) FATO RELEV"
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1395552|fr:1333545+1244296"
+   "fr_count_90d": 2,
+   "sinais_id": "1419321|fr:1418090+1333545"
   },
   {
    "ticker": "CRAA11",
@@ -2896,9 +2896,9 @@
    "descricao": "Fundo imobiliário de tijolo do segmento Agência Bancária, que detém imóveis físicos para geração de renda por aluguel. Gerido pela RB Asset, administrado por Oliveira Trust. Patrimônio de R$ 231 mi, liquidez baixa (~R$ 0.2 mi/dia).",
    "analise": "Negocia a 0.69x o valor patrimonial — desconto de 14% frente à mediana do segmento (0.80). Dividend yield (12m) de 12.0%, acima da mediana dos pares (11.2%); supera 61% do segmento. Retorno de 19.0% em 12 meses (top 26% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de tijolo do segmento Agência Bancária, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: Dividend Yield anualizado de 22,18%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
-   "analise_qual_id": "1387188|fr:1391020+1366021",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Agência Bancária, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: Dividend Yield anualizado de 12,42%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "analise_qual_id": "1417973|fr:1391020+1366021",
    "cotas": 2090621,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -2913,7 +2913,7 @@
      "resumo": "FATO RELEVANTE FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA AGÊNCIAS - RESPONSABILIDADE LIMITADA CNPJ/MF nº 40.189.596/0001-34 TICKER: CXAG11 A RB ASSET MANAGEMENT LTDA. sociedade com"
     }
    ],
-   "fr_count_90d": 4
+   "fr_count_90d": 2
   },
   {
    "ticker": "CXCI11",
@@ -3308,7 +3308,7 @@
    "analise": "Negocia a 0.88x o valor patrimonial — prêmio de 4% frente à mediana do segmento (0.84). Dividend yield (12m) de 19.4%, acima da mediana dos pares (16.7%); supera 96% do segmento. Retorno de 11.1% em 12 meses (abaixo da mediana do segmento). Liquidez média (~R$ 1.4 mi/dia). Cotação a 91% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. ",
    "analise_qual": "Relatório de maio/2026: Fiagro de crédito do agronegócio com alocação em ativos-alvo de 108,8% e carrego de CDI+1%. Fonte: Relatório Gerencial EGAF (Fundos.NET).",
-   "pontos_atencao": "Indicadores de atenção no relatório: PDD) constituída no Fiagro em função da reestrut; recuperação judicial, que; vencimento antecipado e o evento não. Riscos estruturais: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado.",
+   "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado.",
    "analise_qual_id": "manual-1214556",
    "cotas": 3131914,
    "cotacao_em": "2026-12-25",
@@ -3325,7 +3325,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1400938|fr:977674+976963"
+   "sinais_id": "1420657|fr:977674+976963"
   },
   {
    "ticker": "EIRA11",
@@ -3888,22 +3888,22 @@
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Shopping Center, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: distribuição de R$ 0,48. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "Indicadores de atenção no relatório: vacância do Fundo saiu de 7,5%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1416391|fr:1069109+809959",
+   "analise_qual_id": "1416391|fr:1420605+1069109",
    "cotas": 2850000,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "23/12/2025",
+     "data": "23/12/2026",
      "risco": false,
      "resumo": "FATO RELEVANTE GENERAL SHOPPING ATIVO E RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 17.590.518/0001 -25 Código negociação B3: FIGS11 A HEDGE I"
     },
     {
-     "data": "27/12/2024",
+     "data": "23/12/2025",
      "risco": false,
-     "resumo": "FATO RELEVANTE GENERAL SHOPPING ATIVO E RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO CNPJ nº 17.590.518/0001-25 Código negociação B3: FIGS11 A HEDGE INVESTMENTS DISTRIBUIDORA DE TÍT"
+     "resumo": "FATO RELEVANTE GENERAL SHOPPING ATIVO E RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 17.590.518/0001 -25 Código negociação B3: FIGS11 A HEDGE I"
     }
    ],
-   "fr_count_90d": 0
+   "fr_count_90d": 1
   },
   {
    "ticker": "FIIB11",
@@ -3992,9 +3992,9 @@
    "descricao": "Fundo imobiliário híbrido, que combina imóveis físicos e recebíveis (CRI). Gerido pela Oliveira Trust, administrado por Oliveira Trust. Patrimônio de R$ 185 mi, liquidez baixa (~R$ 0.4 mi/dia).",
    "analise": "Negocia a 0.68x o valor patrimonial — desconto de 25% frente à mediana do segmento (0.91). Dividend yield (12m) de 12.3%, acima da mediana dos pares (12.3%); supera 50% do segmento. Retorno de -0.8% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.4 mi/dia). Cotação a 84% da máxima de 52 semanas. Base comparativa: 9 pares do segmento Híbrido. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: combinação de riscos de crédito (CRI) e de vacância dos imóveis. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário híbrido, que combina imóveis físicos e recebíveis (CRI). Indicadores extraídos: Dividend Yield anualizado de 12,47%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário híbrido, que combina imóveis físicos e recebíveis (CRI). Indicadores extraídos: Dividend Yield anualizado de 12,74%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "Indicadores de atenção no relatório: PDD Saldo Residual Leader. Riscos estruturais: combinação de riscos de crédito (CRI) e de vacância dos imóveis. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1387190|fr:1391000+1333362",
+   "analise_qual_id": "1417974|fr:1391000+1333362",
    "cotas": 927162,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -4009,7 +4009,7 @@
      "resumo": "RB CAPITAL RENDA I FUNDO DE INVESTIMENTO IMOBILIÁRIO – FII – RESPONSABILIDADE LIMITADA CNPJ/MF Nº 08.696.175/0001-97 Código ISIN: BRFIIPCTF001 Código de Negociação na B3 (ticker): FI"
     }
    ],
-   "fr_count_90d": 2
+   "fr_count_90d": 1
   },
   {
    "ticker": "FLCR11",
@@ -4143,23 +4143,23 @@
    "analise": "Negocia a 0.98x o valor patrimonial — prêmio de 23% frente à mediana do segmento (0.80). Dividend yield (12m) de 9.2%, abaixo da mediana dos pares (11.2%); supera 26% do segmento. Retorno de 13.0% em 12 meses (top 47% do segmento). Liquidez baixa (~R$ 0.0 mi/dia). Cotação a 96% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa.",
    "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Shopping Center, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: distribuição de R$ 0,150. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Fato relevante (23/07/2025): ...estimento; e V. Os valores inadimplidos serão corrigidos pelo IPCA desde a data de inadimplemento até a data de quitação, acrescidos de juros moratórios de 1% (um por...",
-   "analise_qual_id": "1416393|fr:1057327+951344",
+   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa.",
+   "analise_qual_id": "1416393|fr:1420604+1057327",
    "cotas": 7732987,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "23/12/2026",
+     "risco": false,
+     "resumo": "FATO RELEVANTE HEDGE FLORIPA SHOPPING FII DE RESPONSABILIDADE LIMITADA CNPJ nº 10.375.382/0001-91 Código negociação B3: FLRP11 A HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VA"
+    },
+    {
      "data": "09/12/2025",
      "risco": false,
      "resumo": "FATO RELEVANTE HEDGE FLORIPA SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 10.375.382/0001 -91 Código negociação B3: FLRP 11 A HEDGE INVESTME"
-    },
-    {
-     "data": "23/07/2025",
-     "risco": true,
-     "resumo": "...estimento; e V. Os valores inadimplidos serão corrigidos pelo IPCA desde a data de inadimplemento até a data de quitação, acrescidos de juros moratórios de 1% (um por..."
     }
    ],
-   "fr_count_90d": 0
+   "fr_count_90d": 1
   },
   {
    "ticker": "FTCA11",
@@ -4246,22 +4246,22 @@
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Shopping Center, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: distribuição de R$ 0,25. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "Indicadores de atenção no relatório: vacância saiu de 13,6%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1416396|fr:1067134+1066278",
+   "analise_qual_id": "1416396|fr:1420582+1067134",
    "cotas": 2800149,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "19/12/2025",
+     "data": "23/12/2026",
      "risco": false,
-     "resumo": "FATO RELEVANTE VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 00.332.266/0001-31 Código negociação B3: FVPQ11 A HEDGE INVESTMENTS D"
+     "resumo": "FATO RELEVANTE VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 00.332.266/0001 -31 Código negociação B3: FVPQ11 A HEDGE INVESTMENTS"
     },
     {
-     "data": "18/12/2025",
+     "data": "19/12/2025",
      "risco": false,
      "resumo": "FATO RELEVANTE VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 00.332.266/0001-31 Código negociação B3: FVPQ11 A HEDGE INVESTMENTS D"
     }
    ],
-   "fr_count_90d": 0
+   "fr_count_90d": 1
   },
   {
    "ticker": "FYTO11",
@@ -4338,9 +4338,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Guardian, administrado por Banco Daycoval. Patrimônio de R$ 272 mi, liquidez baixa (~R$ 0.2 mi/dia).",
    "analise": "Negocia a 0.92x o valor patrimonial — prêmio de 4% frente à mediana do segmento (0.88). Dividend yield (12m) de 13.2%, abaixo da mediana dos pares (14.5%); supera 25% do segmento. Retorno de 18.3% em 12 meses (top 20% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 31/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: DY do fundo foi de 1,20%; IPCA + 25,6%; ALOCAÇÃO 60 - 90%. Fonte: relatório no Fundos.NET, ref. 31/10/2026. (Resumo automático.)",
-   "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual_id": "1399175|fr:1029926",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: DY do fundo foi de 1,22%; IPCA + 24,7%; ALOCAÇÃO 60 - 90%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: reperfilamento da divida, e; vencimento antecipado decretado ao longo do mês. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
+   "analise_qual_id": "1418898|fr:1029926",
    "cotas": 28426127,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -4387,24 +4387,24 @@
    "analise": "Negocia a 0.88x o valor patrimonial — prêmio de 10% frente à mediana do segmento (0.80). Dividend yield (12m) de 12.3%, acima da mediana dos pares (11.2%); supera 64% do segmento. Retorno de 3.6% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 13.1 mi/dia). Cotação a 94% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026: FII de tijolo (renda urbana) Guardian Real Estate, com 33 imóveis e estrutura que combina o GARE11 e os FIIs A22 e A59, cada um com cronograma próprio de amortização de dívida. Distribuição de R$ 0,10/cota no mês (DY ~0,98%). Fonte: Relatório Gerencial Guardian/GARE (Fundos.NET), ref. abril/2026.",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 5 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 6 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
    "analise_qual_id": "manual-1212192",
    "cotas": 289186438,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "22/12/2026",
+     "risco": false,
+     "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GUARDIAN REAL ESTATE CNPJ nº 37.295.919/0001-60 Código de Negociação das Cotas na B3: GARE11 FATO RELEVANTE O BANCO DAYCOVAL S.A., instituição fin"
+    },
+    {
      "data": "11/12/2026",
      "risco": false,
      "resumo": "FATO RELEVANTE GUARDIAN REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 37.295.919/0001-60 O BANCO DAYCOVAL S.A., instituição financeira, insc"
-    },
-    {
-     "data": "04/12/2026",
-     "risco": false,
-     "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GUARDIAN REAL ESTATE CNPJ nº 37.295.919/0001-60 Código de Negociação das Cotas na B3: GARE11 FATO RELEVANTE O BANCO DAYCOVAL S.A., instituição"
     }
    ],
-   "fr_count_90d": 5,
-   "sinais_id": "1416486|fr:1409006+1401255"
+   "fr_count_90d": 6,
+   "sinais_id": "1416486|fr:1419034+1409006"
   },
   {
    "ticker": "GCRA11",
@@ -4650,7 +4650,7 @@
    "analise": "Negocia a 0.90x o valor patrimonial — prêmio de 13% frente à mediana do segmento (0.80). Retorno de 40.0% em 12 meses (top 6% do segmento). Liquidez alta (~R$ 5.8 mi/dia). Cotação a 100% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026 (mais recente): General Shopping & Outlets FII (GSFI11), FII de shoppings/outlets (ex.: Outlet Premium São Paulo, Parque Shopping Barueri), ABL própria de ~140 mil m². No mês, distribuição de R$ 0,00/cota (dividend yield 0,0%) — não houve pagamento de rendimentos. Estrutura com alavancagem relevante. Fonte: Relatório Mensal General Shopping, ref. abril/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (ago/26, %. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
+   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (out/26, %. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 96106666,
    "cotacao_em": "2026-12-25",
@@ -4667,7 +4667,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1394600|fr:1205773+1164389"
+   "sinais_id": "1420928|fr:1205773+1164389"
   },
   {
    "ticker": "GSRF11",
@@ -4746,13 +4746,18 @@
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "21/12/2026",
+     "risco": false,
+     "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS RESPONSABILIDADE LIMITADA CNPJ/MF sob o n. º 23.740.527/0001-58 (“FUNDO”) Osasco, 21 de dezembro de 2026 Ticker: GTWR11"
+    },
+    {
      "data": "28/11/2025",
      "risco": false,
      "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS RESPONSABILIDADE LIMITADA CNPJ nº 23.740.527/0001-58 Código de Negociação na B3: GTWR11 FATO RELEVANTE São Paulo – SP, 28 de novem"
     }
    ],
-   "fr_count_90d": 0,
-   "sinais_id": "1403638|fr:1050656"
+   "fr_count_90d": 1,
+   "sinais_id": "1403638|fr:1417978+1050656"
   },
   {
    "ticker": "GZIT11",
@@ -4848,7 +4853,7 @@
    "cotas": 8126783,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0,
-   "sinais_id": "1396274"
+   "sinais_id": "1419631"
   },
   {
    "ticker": "HCRI11",
@@ -5157,7 +5162,7 @@
    "analise": "Negocia a 0.91x o valor patrimonial — prêmio de 13% frente à mediana do segmento (0.80). Dividend yield (12m) de 8.8%, abaixo da mediana dos pares (11.2%); supera 18% do segmento. Retorno de 3.9% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 14.3 mi/dia). Cotação a 97% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de maio/2026: FII de logística (tijolo, gestão ativa) da Pátria, ativo desde 2011, com 41 imóveis, 186 locatários e ABL de 2,22 mi m². WALE de 3,5 anos e aluguel médio de R$ 26,9/m². Fonte: Relatório Gerencial HGLG/Pátria (Fundos.NET), ref. maio/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: vacância física permaneceu 2,9%; alavancagem financeira e 13,8%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 9 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "pontos_atencao": "Indicadores de atenção no relatório: vacância física subiu para 2,9%; alavancagem financeira e 16,7%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 9 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
    "analise_qual_id": "manual-1218334",
    "cotas": 45601745,
    "cotacao_em": "2026-12-25",
@@ -5174,7 +5179,7 @@
     }
    ],
    "fr_count_90d": 9,
-   "sinais_id": "1407904|fr:1415264+1411895"
+   "sinais_id": "1421294|fr:1415264+1411895"
   },
   {
    "ticker": "HGRE11",
@@ -5212,24 +5217,24 @@
    "analise": "Negocia a 0.85x o valor patrimonial — prêmio de 6% frente à mediana do segmento (0.80). Dividend yield (12m) de 10.0%, abaixo da mediana dos pares (11.2%); supera 38% do segmento. Retorno de 18.8% em 12 meses (top 27% do segmento). Liquidez alta (~R$ 2.3 mi/dia). Cotação a 96% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de maio/2026: Patria Real Estate FII (HGRE11, ex-CSHG Real Estate), FII de lajes corporativas (escritórios). Distribuição de R$ 0,85/cota (resultado distribuível de R$ 0,89 — distribui abaixo do gerado, reforçando reserva); dividend yield de ~7,8% a.a. (mercado). Vacância física de 5,8% e financeira de 4,4%. Fonte: Relatório Gerencial Patria, ref. maio/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: vacância física do portfólio para 5,3%; alavancagem financeira, sendo aprox. 60%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 6 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "pontos_atencao": "Indicadores de atenção no relatório: vacância física do portfólio para 5,3%; alavancagem financeira, sendo aprox. 60%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 7 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 11817767,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "01/12/2026",
-     "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRE11 | PATRIA ESCRITÓRIOS FATO RELEVANTE O GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob o nº 27.6"
-    },
-    {
-     "data": "30/11/2026",
+     "data": "21/12/2026",
      "risco": false,
      "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRE11 | PATRIA ESCRITÓRIOS FATO RELEVANTE A GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob o nº 27.6"
+    },
+    {
+     "data": "21/12/2026",
+     "risco": false,
+     "resumo": "Copyright © 2026 Patria Investimentos. All rights reserved Real Estate HGRE11 Patria Escritórios FII Dezembro 2026 Tese de Investimento: Aquisição do Edifício Rochaverá Torre D Agenda 01 Su"
     }
    ],
-   "fr_count_90d": 6,
-   "sinais_id": "1407805|fr:1399096+1397977"
+   "fr_count_90d": 7,
+   "sinais_id": "1407805|fr:1418106+1418008"
   },
   {
    "ticker": "HGRU11",
@@ -5267,24 +5272,24 @@
    "analise": "Negocia a 1.00x o valor patrimonial — prêmio de 25% frente à mediana do segmento (0.80). Dividend yield (12m) de 9.7%, abaixo da mediana dos pares (11.2%); supera 31% do segmento. Retorno de 15.3% em 12 meses (top 40% do segmento). Liquidez alta (~R$ 4.7 mi/dia). Cotação a 98% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de maio/2026: Patria Renda Urbana FII (HGRU11, ex-CSHG Renda Urbana), portfólio de varejo (supermercados e lojas) e educacional, com predominância de contratos atípicos de longo prazo. PL ~R$ 3,0 bi. Dividend yield patrimonial de 8,8% a.a. e vacância financeira muito baixa (0,8%). Opera com alavancagem financeira. Fonte: Relatório Gerencial Patria, ref. maio/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: alavancagem de 4,2%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "pontos_atencao": "Indicadores de atenção no relatório: alavancagem de 4,2%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Volume atipico de 6 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 23238024,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "17/12/2026",
+     "data": "23/12/2026",
      "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRU11 | PATRIA RENDA URBANA FII FATO RELEVANTE A GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob o n"
+     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRU11 | PATRIA RENDA URBANA FATO RELEVANTEA GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob o nº 27.65"
     },
     {
-     "data": "11/12/2026",
+     "data": "22/12/2026",
      "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRU11 | PATRIA RENDA URBANA FII FATO RELEVANTE A GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob nº 2"
+     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR HGRU11 | PATRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO – RESPONSABILIDADE LIMITADA FATO RELEVANTE GENIAL INVESTIMENTOS CORRETORA"
     }
    ],
-   "fr_count_90d": 4,
-   "sinais_id": "1407807|fr:1415266+1408940"
+   "fr_count_90d": 6,
+   "sinais_id": "1407807|fr:1420579+1418395"
   },
   {
    "ticker": "HLOG11",
@@ -5321,24 +5326,24 @@
    "descricao": "Fundo imobiliário de tijolo do segmento Galpão Logístico, que detém imóveis físicos para geração de renda por aluguel. Gerido pela Hedge Investments — gestora especializada em fundos imobiliários, administrado por Hedge. Patrimônio de R$ 507 mi, liquidez baixa (~R$ 0.1 mi/dia).",
    "analise": "Negocia a 0.76x o valor patrimonial — desconto de 5% frente à mediana do segmento (0.80). Dividend yield (12m) de 9.9%, abaixo da mediana dos pares (11.2%); supera 37% do segmento. Retorno de 22.3% em 12 meses (top 21% do segmento). Liquidez baixa (~R$ 0.1 mi/dia). Cotação a 98% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 24/11/2026 — Fundo imobiliário de tijolo do segmento Galpão Logístico, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: rendimento é de R$ 0,072. Fonte: relatório no Fundos.NET, ref. 24/11/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Galpão Logístico, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: rendimento é de R$ 0,072. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "Indicadores de atenção no relatório: vacância do estado ficou em 4,5%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1391088|fr:1052558+897961",
+   "analise_qual_id": "1418927|fr:1418906+1052558",
    "cotas": 42500000,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "22/12/2026",
+     "risco": false,
+     "resumo": "FATO RELEVANTE HEDGE LOGISTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 27.486.542/0001 -72 Código negociação B3: HLOG11 A HEDGE INVESTMENTS DISTR"
+    },
+    {
      "data": "02/12/2025",
      "risco": false,
      "resumo": "FATO RELEVANTE HEDGE LOGISTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 27.486.542/0001-72 Código negociação B3: HLOG11 A HEDGE INVESTMENTS DISTRI"
-    },
-    {
-     "data": "09/05/2025",
-     "risco": false,
-     "resumo": "FATO RELEVANTE HEDGE LOGISTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO CNPJ nº 27.486.542/0001-72 Código negociação B3: HLOG11 A HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES"
     }
    ],
-   "fr_count_90d": 0
+   "fr_count_90d": 1
   },
   {
    "ticker": "HOFC11",
@@ -5376,23 +5381,23 @@
    "analise": "Negocia a 0.60x o valor patrimonial — desconto de 25% frente à mediana do segmento (0.80). Retorno de 19.2% em 12 meses (top 24% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
-   "pontos_atencao": "Indicadores de atenção no relatório: inadimplemento contratual. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
-   "analise_qual_id": "1416451|fr:1415297+1366224",
+   "pontos_atencao": "Indicadores de atenção no relatório: inadimplemento contratual. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "analise_qual_id": "1418958|fr:1420548+1415297",
    "cotas": 3682200,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "17/12/2026",
+     "data": "23/12/2026",
      "risco": false,
-     "resumo": "FATO RELEVANTE HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 31.894.369/0001 -19 Código negociação B3: HOFC11 A HEDGE INVESTMENTS"
+     "resumo": "FATO RELEVANTE HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 31.894.369/0001 -19 Código negociação B3: HOFC11 A HEDGE INVESTME"
     },
     {
-     "data": "30/10/2026",
+     "data": "17/12/2026",
      "risco": false,
      "resumo": "FATO RELEVANTE HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA CNPJ nº 31.894.369/0001 -19 Código negociação B3: HOFC11 A HEDGE INVESTMENTS"
     }
    ],
-   "fr_count_90d": 4
+   "fr_count_90d": 3
   },
   {
    "ticker": "HPDP11",
@@ -5484,9 +5489,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Hedge Investments — gestora especializada em fundos imobiliários, administrado por Hedge. Patrimônio de R$ 460 mi, liquidez baixa (~R$ 0.3 mi/dia).",
    "analise": "Negocia a 0.94x o valor patrimonial — prêmio de 7% frente à mediana do segmento (0.88). Dividend yield (12m) de 12.1%, abaixo da mediana dos pares (14.5%); supera 5% do segmento. Retorno de 12.4% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.3 mi/dia). Cotação a 98% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuição de R$ 0,10; High Grade representa cerca de 33%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "Indicadores de atenção no relatório: LTV) a 65%. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Fato relevante (06/11/2026): ...vante, sem qualquer evento de inadimplemento, e a Gestora espera que os pagamentos remanescentes ocorram nos prazos e condições previstos nos respectivos documentos. Os...",
-   "analise_qual_id": "1400048|fr:1370641",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuição de R$ 0,10; High Grade representa cerca de 33%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: LTV) de 61%. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Fato relevante (06/11/2026): ...vante, sem qualquer evento de inadimplemento, e a Gestora espera que os pagamentos remanescentes ocorram nos prazos e condições previstos nos respectivos documentos. Os...",
+   "analise_qual_id": "1418950|fr:1370641",
    "cotas": 51685917,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 1,
@@ -5842,18 +5847,18 @@
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "23/12/2026",
+     "risco": false,
+     "resumo": "FATO RELEVANTE REAVALIAÇÃO DE INVESTIMENTO INVISTA BRAZILIAN BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO CNPJ/MF 52.551.605/0001-74 O INVISTA BRAZILIAN BUSINESS PARK FU"
+    },
+    {
      "data": "29/10/2026",
      "risco": false,
      "resumo": "INVISTA BRAZILIAN BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO CNPJ/MF nº 52.551.605/0001 -74 (“Fundo”) Código de Negociação B3: IBBP11 FATO RELEVANTE A VÓRTX DISTRIBUIDOR"
-    },
-    {
-     "data": "06/08/2026",
-     "risco": false,
-     "resumo": "FATO RELEVANTE INVISTA BRAZILIAN BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIARIO CNPJ N° 52.551.605/0001-74 A VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., insti"
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1407749|fr:1362941+1278947"
+   "fr_count_90d": 2,
+   "sinais_id": "1407749|fr:1420476+1362941"
   },
   {
    "ticker": "IBCR11",
@@ -6466,9 +6471,9 @@
    "descricao": "Fundo imobiliário de fundos (FoF), que investe em cotas de outros FIIs para diversificação. Gerido pela JHSF Capital, administrado por BTG Pactual. Patrimônio de R$ 1.0 bi, liquidez baixa (~R$ 0.3 mi/dia).",
    "analise": "Negocia a 0.76x o valor patrimonial — desconto de 8% frente à mediana do segmento (0.83). Dividend yield (12m) de 9.2%, abaixo da mediana dos pares (13.2%); supera 0% do segmento. Retorno de 5.5% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.3 mi/dia). Cotação a 84% da máxima de 52 semanas. Base comparativa: 15 pares do segmento FoF. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: desempenho e taxas dos FIIs investidos e dupla camada de custos. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de fundos (FoF), que investe em cotas de outros FIIs para diversificação. Indicadores extraídos: rendimentos acumulados) de R$ 49,70; yield anualizado de 15,0%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de fundos (FoF), que investe em cotas de outros FIIs para diversificação. Indicadores extraídos: rendimentos acumulados) de R$ 51,32; yield anualizado de 13,9%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "desempenho e taxas dos FIIs investidos e dupla camada de custos. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1393344|fr:1358132+1341606",
+   "analise_qual_id": "1420347|fr:1358132+1341606",
    "cotas": 5213036,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -6575,7 +6580,7 @@
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 30/11/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: distribuição mensal mínima de R$ 1,00. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "Indicadores de atenção no relatório: inadimplência de 50%; recuperação judicial, passou de 82% para 50% do par, regra p; inadimplemento de 23%, até que os termos fin. Riscos estruturais: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Fato relevante (13/11/2026): ...11 | Fato Relevante | pág. 2 reestruturação observados ao longo do ano e de seus impactos sobre as condições de pagamento e as perspectivas de recuperação dos créditos.... Fato relevante (05/11/2026): ...11 | Fato Relevante | pág. 2 reestruturação observados ao longo do ano e de seus impactos sobre as condições de pagamento e as perspectivas de recuperação dos créditos....",
-   "analise_qual_id": "1415252|fr:1384743+1370565",
+   "analise_qual_id": "1418892|fr:1384743+1370565",
    "cotas": 2141248,
    "cotacao_em": "2026-12-15",
    "fatos_relevantes": [
@@ -6737,7 +6742,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1388523|fr:794092+623061"
+   "sinais_id": "1418416|fr:794092+623061"
   },
   {
    "ticker": "JSCR11",
@@ -6827,7 +6832,7 @@
    "analise": "Negocia a 0.58x o valor patrimonial — desconto de 27% frente à mediana do segmento (0.80). Dividend yield (12m) de 9.6%, abaixo da mediana dos pares (11.2%); supera 29% do segmento. Retorno de 3.4% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 3.3 mi/dia). Cotação a 89% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de abril/2026: JS Real Estate Multigestão FII (JSRE11, gestão Safra), FII de lajes corporativas premium (escritórios de alto padrão em São Paulo), cota de fechamento ~R$ 64,80. Vacância física estável em ~7% e crescimento real de aluguéis de 9,3% (reajustes/relocações positivos). Fonte: Relatório Gerencial Safra, ref. abril/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: vacância do edifício de 3,4%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "pontos_atencao": "Indicadores de atenção no relatório: vacância do ativo de 14,5%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 20767328,
    "cotacao_em": "2026-12-25",
@@ -6844,7 +6849,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1389277|fr:1245997+1128137"
+   "sinais_id": "1418062|fr:1245997+1128137"
   },
   {
    "ticker": "JURO11",
@@ -7330,7 +7335,7 @@
    "cotas": 19663235,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0,
-   "sinais_id": "1389421"
+   "sinais_id": "1418864"
   },
   {
    "ticker": "KNHY11",
@@ -7630,9 +7635,9 @@
    "descricao": "Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Gerido pela Kinea — uma das maiores gestoras de fundos listados do Brasil, ligada ao Itaú, administrado por Intrag. Patrimônio de R$ 350 mi, liquidez baixa (~R$ 0.2 mi/dia). Taxa de administração de 2.00% a.a., taxa de performance de 20%, indexado a CDI+ 5.00%.",
    "analise": "Negocia a 0.35x o valor patrimonial — desconto de 59% frente à mediana do segmento (0.84). Dividend yield (12m) de 33.8%, acima da mediana dos pares (16.7%); supera 100% do segmento. Retorno de 27.6% em 12 meses (top 20% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 99% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 31/10/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Fonte: relatório no Fundos.NET, ref. 31/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1398294",
+   "analise_qual_id": "1419255",
    "cotas": 354677,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0
@@ -7949,7 +7954,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1389424|fr:1198681+675231"
+   "sinais_id": "1418404|fr:1198681+675231"
   },
   {
    "ticker": "MAXR11",
@@ -8050,7 +8055,7 @@
     "duration": "4,3 anos",
     "visao": "mantemos um viés positivo para o fundo em função de sua excelente liquidez e por sua carteira diversificada em operações que apresentam garantias imobiliárias sólidas. A recente reciclagem do portfólio elevou o carrego da carteira, com maior diversificação de devedores e manutenção da duration. Ainda, o fundo acumula reservas, o que deve sustentar os dividendos no patamar atual."
    },
-   "sinais_id": "1391038"
+   "sinais_id": "1419966"
   },
   {
    "ticker": "MCRE11",
@@ -8091,8 +8096,15 @@
    "analise_qual_id": "manual-rg-202605",
    "cotas": 111598921,
    "cotacao_em": "2026-12-25",
-   "fr_count_90d": 0,
-   "sinais_id": "1405050"
+   "fr_count_90d": 1,
+   "sinais_id": "1405050|fr:1420596",
+   "fatos_relevantes": [
+    {
+     "data": "23/12/2026",
+     "risco": false,
+     "resumo": "Internal use only CLASSE ÚNICA DO MAUÁ CAPITAL REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ nº 36.655.973/0001-06 - Código de Negociação na B3: MCRE11"
+    }
+   ]
   },
   {
    "ticker": "MFII11",
@@ -8482,9 +8494,9 @@
    "descricao": "Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Gerido pela Fator ORE, administrado por Singulare. Patrimônio de R$ 89 mi, liquidez baixa (~R$ 0.1 mi/dia).",
    "analise": "Negocia a 0.84x o valor patrimonial — prêmio de 0% frente à mediana do segmento (0.84). Dividend yield (12m) de 17.1%, acima da mediana dos pares (16.7%); supera 60% do segmento. Retorno de 28.5% em 12 meses (top 12% do segmento). Liquidez baixa (~R$ 0.1 mi/dia). Cotação a 91% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: distribuição de R$ 0,105; dividend yield de 16,2%; CDI + 2%; ativos-alvo representou 73,5%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: distribuição de R$ 0,100; dividend yield de 18,3%; CDI + 2%; ativos-alvo representou 62,1%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1390008|fr:861552",
+   "analise_qual_id": "1419487|fr:861552",
    "cotas": 9032999,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -8531,23 +8543,23 @@
    "analise": "Negocia a 0.73x o valor patrimonial — desconto de 17% frente à mediana do segmento (0.88). Dividend yield (12m) de 18.5%, acima da mediana dos pares (14.5%); supera 88% do segmento. Retorno de 6.6% em 12 meses (abaixo da mediana do segmento). Liquidez média (~R$ 0.5 mi/dia). Cotação a 84% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de 31/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: rendimentos foi de R$ 1,50; IPCA + 10%. Fonte: relatório no Fundos.NET, ref. 31/10/2026. (Resumo automático.)",
-   "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Fato relevante (11/12/2026): ...tas do OUJP11. A data-base da liquidação do Fundo ocorrerá no dia 05 de fevereiro de 2027. O pagamento da amortização será realizado no dia 16 de fevereiro de 2027.... Fato relevante (18/11/2026): ...o de cronograma indicativo de liquidação do Fundo. Distribuição extraordinária de rendimentos A distribuição extraordinária tem como objetivo antecipar aos cotistas o... Volume atipico de 6 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
-   "analise_qual_id": "1416445|fr:1409040+1388678",
+   "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Fato relevante (21/12/2026): ...27 7 Data-base do evento de liquidação do Fundo 05/02/2027 8 Cotas do RBIC11 e FTRR11 recebidas pelos cotistas do OUJP11 12/02/2027 9 Pagamento aos Cotistas ref... Fato relevante (11/12/2026): ...tas do OUJP11. A data-base da liquidação do Fundo ocorrerá no dia 05 de fevereiro de 2027. O pagamento da amortização será realizado no dia 16 de fevereiro de 2027.... Volume atipico de 7 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "analise_qual_id": "1416445|fr:1417859+1409040",
    "cotas": 3252384,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "21/12/2026",
+     "risco": true,
+     "resumo": "...27 7 Data-base do evento de liquidação do Fundo 05/02/2027 8 Cotas do RBIC11 e FTRR11 recebidas pelos cotistas do OUJP11 12/02/2027 9 Pagamento aos Cotistas ref..."
+    },
+    {
      "data": "11/12/2026",
      "risco": true,
      "resumo": "...tas do OUJP11. A data-base da liquidação do Fundo ocorrerá no dia 05 de fevereiro de 2027. O pagamento da amortização será realizado no dia 16 de fevereiro de 2027...."
-    },
-    {
-     "data": "18/11/2026",
-     "risco": true,
-     "resumo": "...o de cronograma indicativo de liquidação do Fundo. Distribuição extraordinária de rendimentos A distribuição extraordinária tem como objetivo antecipar aos cotistas o..."
     }
    ],
-   "fr_count_90d": 6
+   "fr_count_90d": 7
   },
   {
    "ticker": "OXRL11",
@@ -8676,7 +8688,7 @@
    "analise": "Negocia a 0.86x o valor patrimonial — desconto de 3% frente à mediana do segmento (0.88). Dividend yield (12m) de 13.6%, abaixo da mediana dos pares (14.5%); supera 36% do segmento. Retorno de 9.2% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 2.8 mi/dia). Cotação a 95% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). ",
    "analise_qual": "Relatório de maio/2026: Patria Crédito Índice de Preços FII (PCIP11), FII de papel/CRI da Patria com carteira majoritariamente indexada à inflação (IPCA+). Rendimento distribuído de R$ 0,89/cota no mês. Taxa de administração de 1,0% a.a. Fonte: Relatório Gerencial Patria, ref. maio/2026.",
-   "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA).",
+   "pontos_atencao": "Indicadores de atenção no relatório: LTV médio ponderado é de 55%. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA).",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 17011707,
    "cotacao_em": "2026-12-25",
@@ -8698,7 +8710,7 @@
     "duration": "3,5 anos",
     "visao": "o fundo possui uma carteira diversificada, com diferentes perfis de risco e devedores, além de contar com boas garantias imobiliárias. Contudo, diante das movimentações recentes (incorporação do BARI11 e PLCR11), adotamos uma postura mais cautelosa, aguardando maiores definições sobre os impactos estruturais e estratégicos que podem decorrer dessa fusão."
    },
-   "sinais_id": "1391102|fr:1360896+1304712"
+   "sinais_id": "1418941|fr:1360896+1304712"
   },
   {
    "ticker": "PLAG11",
@@ -9155,18 +9167,18 @@
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
-     "data": "04/04/2025",
+     "data": "24/12/2026",
      "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR PVBI11 | FII VBI PRIME PROPERTIES FATO RELEVANTE A BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM, inscrita no CNPJ/MF sob o nº 59.281.253/0001"
+     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR Internal use only PVBI11 | FII VBI PRIME PROPERTIES FATO RELEVANTE A BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM., inscrita no CNPJ sob o nº"
     },
     {
-     "data": "10/02/2025",
+     "data": "23/12/2026",
      "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR PVBI11 |FII VBI PRIME PROPERTIES Fato Relevante A BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM, inscrita no CNPJ/MF sob o nº 59.281.253/0001-"
+     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR Internal use only PVBI11 | FII VBI PRIME PROPERTIES FATO RELEVANTE A BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM., inscrita no CNPJ sob o nº"
     }
    ],
-   "fr_count_90d": 0,
-   "sinais_id": "1416371|fr:873293+835154"
+   "fr_count_90d": 2,
+   "sinais_id": "1416371|fr:1420699+1420598"
   },
   {
    "ticker": "RBFM11",
@@ -9256,9 +9268,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Rio Bravo — gestora pioneira em fundos imobiliários, administrado por BRL Trust. Patrimônio de R$ 188 mi, liquidez baixa (~R$ 0.4 mi/dia).",
    "analise": "Negocia a 0.74x o valor patrimonial — desconto de 16% frente à mediana do segmento (0.88). Dividend yield (12m) de 15.1%, acima da mediana dos pares (14.5%); supera 66% do segmento. Retorno de 12.6% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.4 mi/dia). Cotação a 94% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuiu R$ 0,75; dividend yield anualizado de 16,2%; IPCA + 9,8%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "Indicadores de atenção no relatório: High Yield, 32,3% em Middle Risk e 21,7%; vencimento antecipado; 39,1% em High Yield. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1397660|fr:1209779+1005406",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuiu R$ 0,75; Yield, 25,4%; IPCA + 9,8%; 21,6% em High Grade. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: High Yield, 25,4% em Middle Risk e; vencimento antecipado; 43,9% em High Yield. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "analise_qual_id": "1420934|fr:1209779+1005406",
    "cotas": 2167957,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -9310,9 +9322,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Rio Bravo — gestora pioneira em fundos imobiliários, administrado por BRL Trust. Patrimônio de R$ 176 mi, liquidez baixa (~R$ 0.4 mi/dia).",
    "analise": "Negocia a 0.81x o valor patrimonial — desconto de 9% frente à mediana do segmento (0.88). Dividend yield (12m) de 16.8%, acima da mediana dos pares (14.5%); supera 84% do segmento. Retorno de 9.9% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.4 mi/dia). Cotação a 96% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuiu R$ 0,90; dividend yield equivale a CDI + 5,4%; CDI + 5,4%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "Indicadores de atenção no relatório: LTV médio da carteira é de 47%; High Yield; 69,1% estão em High Yield. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1397657",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuiu R$ 0,88; dividend yield anualizado de 19,2%; CDI + 5,8%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: LTV médio da carteira é de 47%; High Yield; 69,0% estão em High Yield. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "analise_qual_id": "1420933",
    "cotas": 1893505,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0
@@ -9398,9 +9410,9 @@
    "descricao": "Fundo imobiliário de desenvolvimento, voltado à incorporação e venda de empreendimentos. Gerido pela RB Asset, administrado por Oliveira Trust. Patrimônio de R$ 120 mi, liquidez baixa (~R$ 0.2 mi/dia).",
    "analise": "Negocia a 1.00x o valor patrimonial — prêmio de 94% frente à mediana do segmento (0.52). Dividend yield (12m) de 17.5%, abaixo da mediana dos pares (19.9%); supera 25% do segmento. Retorno de 16.8% em 12 meses (top 25% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 95% da máxima de 52 semanas. Base comparativa: 5 pares do segmento Desenvolvimento. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: execução e venda das obras e fluxo de caixa irregular. Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de desenvolvimento, voltado à incorporação e venda de empreendimentos. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de desenvolvimento, voltado à incorporação e venda de empreendimentos. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "execução e venda das obras e fluxo de caixa irregular. Liquidez reduzida em bolsa.",
-   "analise_qual_id": "1406264|fr:1400889+1272345",
+   "analise_qual_id": "1420388|fr:1400889+1272345",
    "cotas": 1528615,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -9451,9 +9463,9 @@
    "descricao": "Fundo imobiliário de tijolo do segmento Renda Urbana, que detém imóveis físicos para geração de renda por aluguel. Gerido pela RB Asset, administrado por Banco Daycoval. Patrimônio de R$ 133 mi, liquidez baixa (~R$ 0.1 mi/dia).",
    "analise": "Negocia a 0.52x o valor patrimonial — desconto de 36% frente à mediana do segmento (0.80). Dividend yield (12m) de 17.8%, acima da mediana dos pares (11.2%); supera 93% do segmento. Retorno de 3.5% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.1 mi/dia). Cotação a 93% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de tijolo do segmento Renda Urbana, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: Dividend Yield anualizado de 18,68%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Renda Urbana, que detém imóveis físicos para geração de renda por aluguel. Indicadores extraídos: Dividend Yield anualizado de 18,28%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1387179|fr:1118294+866564",
+   "analise_qual_id": "1418107|fr:1118294+866564",
    "cotas": 1851786,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -9567,18 +9579,18 @@
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "23/12/2026",
+     "risco": false,
+     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR RBRP | FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA PROPERTIES – FII RESPONSABILIDADE LIMITADA FATO RELEVANTE A APEX GROUP DISTRIBUIDORA DE TÍ"
+    },
+    {
      "data": "02/12/2026",
      "risco": false,
      "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR RBRP | FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA PROPERTIES – FII RESPONSABILIDADE LIMITADA FATO RELEVANTE A APEX GROUP DISTRIBUIDORA DE"
-    },
-    {
-     "data": "18/09/2026",
-     "risco": false,
-     "resumo": "GESTOR ADMINISTRADOR E ESCRITURADOR RBRP | PATRIA PROPERTIES FATO RELEVANTE A APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., inscrita no CNPJ/MF sob o nº 13."
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1416419|fr:1399975+1324144"
+   "fr_count_90d": 2,
+   "sinais_id": "1416419|fr:1420533+1399975"
   },
   {
    "ticker": "RBRR11",
@@ -9807,7 +9819,7 @@
     "duration": "2,3 anos",
     "visao": "mantemos o RBRY11 como um de nossos top picks pelo fato de o fundo possuir: (i) garantias sólidas e localizadas majoritariamente no estado de São Paulo; (ii) um perfil de risco arrojado, mas que segue entregando rendimentos consistentes; e (iii) grande capacidade de originação de novas operações, o que possibilita a negociação de garantias e taxas mais atrativas."
    },
-   "sinais_id": "1390231|fr:1100752+1058416"
+   "sinais_id": "1419253|fr:1100752+1058416"
   },
   {
    "ticker": "RBVA11",
@@ -10624,24 +10636,24 @@
    "analise": "Negocia a 0.91x o valor patrimonial — prêmio de 14% frente à mediana do segmento (0.80). Dividend yield (12m) de 13.5%, acima da mediana dos pares (11.2%); supera 74% do segmento. Retorno de 11.6% em 12 meses (abaixo da mediana do segmento). Liquidez alta (~R$ 3.7 mi/dia). Cotação a 95% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026: Riza Terrax FII (RZTR11), FII de agronegócio focado em terras agrícolas (sale-leaseback/arrendamento, gestão Riza), com fazendas em regiões como Sorriso, Canarana e São José do Xingu (MT). Cota patrimonial de R$ 91,74. Último rendimento pago de R$ 1,00/cota (DY mensal de 1,11%; 14,17% em 12 meses). A colheita da soja foi finalizada com boas condições das lavouras. Fonte: Relatório de Gestão Riza, ref. abril/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: recuperação judicial desde setembro de 2024, por sua vez,; inadimplemento do arrendamento, o. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Fato relevante (13/11/2026): ...conômico, ajuizaram pedido de recuperação judicial perante a Vara Cível da Comarca de Montividiu/GO, cujo plano foi aprovado pelos credores e homologado em 29 de junho d...",
+   "pontos_atencao": "Indicadores de atenção no relatório: recuperação judicial desde setembro de 2024, por sua vez,; inadimplemento do arrendamento, o. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Fato relevante (13/11/2026): ...conômico, ajuizaram pedido de recuperação judicial perante a Vara Cível da Comarca de Montividiu/GO, cujo plano foi aprovado pelos credores e homologado em 29 de junho d... Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 18851720,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
     {
+     "data": "21/12/2026",
+     "risco": false,
+     "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA TERRAX RESPONSABILIDADE LIMITADA CNPJ nº 36.501.128/0001-86 – Código de Negociação na B3: RZTR11 FATO RELEVANTE A GENIAL INVESTIMENT"
+    },
+    {
      "data": "13/11/2026",
      "risco": true,
      "resumo": "...conômico, ajuizaram pedido de recuperação judicial perante a Vara Cível da Comarca de Montividiu/GO, cujo plano foi aprovado pelos credores e homologado em 29 de junho d..."
-    },
-    {
-     "data": "13/10/2026",
-     "risco": false,
-     "resumo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA TERRAX RESPONSABILIDADE LIMITADA CNPJ nº 36.501.128/0001-86 – Código de Negociação na B3: RZTR11 FATO RELEVANTE A GENIAL INVESTIMENTOS"
     }
    ],
-   "fr_count_90d": 3,
-   "sinais_id": "1417474|fr:1386032+1348111"
+   "fr_count_90d": 4,
+   "sinais_id": "1417474|fr:1417997+1386032"
   },
   {
    "ticker": "RZZR11",
@@ -10931,7 +10943,7 @@
    "analise": "Negocia a 1.09x o valor patrimonial — prêmio de 37% frente à mediana do segmento (0.80). Liquidez média (~R$ 1.9 mi/dia). Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. ",
    "analise_qual": "Relatório de abril/2026: Pátio Paulista FII (SHPP11, gestão Capitânia), FII monoativo do Shopping Pátio Paulista (São Paulo/SP), ativos de ~R$ 503 mi. Rendimento de R$ 0,056/cota no mês, com dividend yield de 6,11% a.a. Ocupação de 100%. Fonte: Relatório Mensal Capitânia, ref. abril/2026.",
-   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (ago/26, %. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
+   "pontos_atencao": "Indicadores de atenção no relatório: Taxa de Ocupação (out/26, %. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 51067415,
    "cotacao_em": "2026-12-25",
@@ -10948,7 +10960,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1395534|fr:1212196+1158376"
+   "sinais_id": "1419319|fr:1212196+1158376"
   },
   {
    "ticker": "SMRE11",
@@ -11039,7 +11051,7 @@
    "analise": "Negocia a 0.97x o valor patrimonial — prêmio de 15% frente à mediana do segmento (0.84). Dividend yield (12m) de 15.6%, abaixo da mediana dos pares (16.7%); supera 24% do segmento. Retorno de 21.8% em 12 meses (top 36% do segmento). Liquidez alta (~R$ 2.0 mi/dia). Cotação a 95% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. ",
    "analise_qual": "Relatório (ref. maio/2026): Fiagro de crédito do agronegócio com inadimplência de 0,00% na carteira e yield anualizado de ~14,4%; distribuição de R$ 0,12/cota. Fonte: Relatório Gerencial SNAG (Fundos.NET).",
-   "pontos_atencao": "Indicadores de atenção no relatório: alavancagem em 3,45x o EBITDA. Cerca de 48%. Riscos estruturais: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado.",
+   "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado.",
    "analise_qual_id": "manual-1204482",
    "cotas": 60740353,
    "cotacao_em": "2026-12-25",
@@ -11056,7 +11068,7 @@
     }
    ],
    "fr_count_90d": 0,
-   "sinais_id": "1392086|fr:1282094+1122674"
+   "sinais_id": "1419367|fr:1282094+1122674"
   },
   {
    "ticker": "SNCI11",
@@ -11093,9 +11105,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Suno — gestora ligada à casa de análise Suno, administrado por BTG Pactual. Patrimônio de R$ 407 mi, liquidez média (~R$ 0.5 mi/dia).",
    "analise": "Negocia a 0.88x o valor patrimonial — desconto de 0% frente à mediana do segmento (0.88). Dividend yield (12m) de 14.0%, abaixo da mediana dos pares (14.5%); supera 39% do segmento. Retorno de 11.5% em 12 meses (abaixo da mediana do segmento). Liquidez média (~R$ 0.5 mi/dia). Cotação a 96% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). ",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuiu R$ 1,00; IPCA + 7%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "Indicadores de atenção no relatório: LTV 66,16%; repactuação de parte do CRI em dívidas distintas para cada sócio; vencimento antecipado, inadimplência ou repactuação. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA).",
-   "analise_qual_id": "1392010",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: dividend yield) closed at 14.91%; IPCA + 7%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: LTV 66.21%; default or restructuring with a hairc. Riscos estruturais: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA).",
+   "analise_qual_id": "1420602",
    "cotas": 4200000,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0
@@ -11244,9 +11256,9 @@
    "descricao": "Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Gerido pela Suno — gestora ligada à casa de análise Suno, administrado por Singulare. Patrimônio de R$ 63 mi, liquidez baixa (~R$ 0.4 mi/dia).",
    "analise": "Negocia a 0.97x o valor patrimonial — prêmio de 14% frente à mediana do segmento (0.84). Dividend yield (12m) de 12.3%, abaixo da mediana dos pares (16.7%); supera 8% do segmento. Retorno de 14.3% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.4 mi/dia). Cotação a 100% da máxima de 52 semanas. Base comparativa: 25 pares do segmento Imobiliário. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 30/10/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: distribuição mensal de R$ 0,10; Yield CRAs (All In) 17,51%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fiagro do tipo imobiliário, focado em recebíveis e ativos do agronegócio. Indicadores extraídos: distribuição mensal de R$ 0,10; Yield CRAs (All In) 17,51%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito do agronegócio (clima e preços de commodities), concentração por cultura/região e marcação a mercado. Liquidez reduzida em bolsa.",
-   "analise_qual_id": "1392190|fr:1204279+955660",
+   "analise_qual_id": "1419358|fr:1204279+955660",
    "cotas": 12089907,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -11339,13 +11351,18 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela Suno — gestora ligada à casa de análise Suno, administrado por BTG Pactual. Patrimônio de R$ 70 mi, liquidez baixa (~R$ 0.2 mi/dia).",
    "analise": "Negocia a 1.00x o valor patrimonial — prêmio de 13% frente à mediana do segmento (0.88). Dividend yield (12m) de 15.8%, acima da mediana dos pares (14.5%); supera 72% do segmento. Retorno de 14.5% em 12 meses (top 41% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 100% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: Dividend Yield of 14.10%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2025 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: distribuição de R$ 0,10; Yield IMA-B e de 37,65%. Fonte: relatório no Fundos.NET, ref. 30/11/2025. (Resumo automático.)",
    "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual_id": "1393348|fr:1293917",
+   "analise_qual_id": "1419260|fr:1418867+1293917",
    "cotas": 7418243,
    "cotacao_em": "2026-12-25",
-   "fr_count_90d": 0,
+   "fr_count_90d": 1,
    "fatos_relevantes": [
+    {
+     "data": "22/12/2026",
+     "risco": false,
+     "resumo": "Internal use only SUNO MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ nº 52.227.760/0001-30 (“Classe” ou “Fundo”) FATO RELEVANTE A BTG PACTUAL S"
+    },
     {
      "data": "14/08/2026",
      "risco": false,
@@ -11537,7 +11554,7 @@
    "analise": "Negocia a 0.84x o valor patrimonial — prêmio de 5% frente à mediana do segmento (0.80). Dividend yield (12m) de 13.9%, acima da mediana dos pares (11.2%); supera 83% do segmento. Retorno de 10.1% em 12 meses (abaixo da mediana do segmento). Liquidez média (~R$ 1.9 mi/dia). Cotação a 91% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual": "Relatório de maio/2026: Tellus Properties FII (TEPP11), FII de lajes corporativas (escritórios), gestão Tellus. Distribuição de R$ 0,131/cota no mês (resultado gerado de apenas R$ 0,076/cota — distribui bem acima do gerado). Vacância física de 5,69%. Fonte: Relatório Gerencial Tellus, ref. maio/2026.",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira. Volume atipico de 4 fatos relevantes nos ultimos 90 dias (possivel evento em curso).",
+   "pontos_atencao": "Indicadores de atenção no relatório: vacância do ativo para 22,48%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
    "analise_qual_id": "manual-rg-202605",
    "cotas": 49616923,
    "cotacao_em": "2026-12-25",
@@ -11553,8 +11570,8 @@
      "resumo": "TELLUS PROPERTIES - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA CNPJ nº 26.681.370/0001-25 - Código de Negociação na B3: TEPP11 (“Fundo”) FATO RELEVANTE O"
     }
    ],
-   "fr_count_90d": 4,
-   "sinais_id": "1393362|fr:1407699+1391074"
+   "fr_count_90d": 2,
+   "sinais_id": "1418875|fr:1407699+1391074"
   },
   {
    "ticker": "TGAR11",
@@ -11813,7 +11830,7 @@
     }
    ],
    "fr_count_90d": 5,
-   "sinais_id": "1387150|fr:1403569+1402411"
+   "sinais_id": "1417926|fr:1403569+1402411"
   },
   {
    "ticker": "TRXB11",
@@ -12837,9 +12854,9 @@
    "descricao": "Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Gerido pela V2 Investimentos, administrado por Vórtx. Patrimônio de R$ 319 mi, liquidez baixa (~R$ 0.2 mi/dia).",
    "analise": "Negocia a 0.48x o valor patrimonial — desconto de 40% frente à mediana do segmento (0.80). Retorno de 60.8% em 12 meses (top 1% do segmento). Liquidez baixa (~R$ 0.2 mi/dia). Cotação a 91% da máxima de 52 semanas. Base comparativa: 100 pares do segmento Tijolo. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
-   "pontos_atencao": "vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1397576|fr:1371696+1299421",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de tijolo do segmento Laje Corporativa, que detém imóveis físicos para geração de renda por aluguel. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
+   "pontos_atencao": "Indicadores de atenção no relatório: ocupação física passa de 86,29%. Riscos estruturais: vacância e inadimplência de inquilinos, concentração em poucos imóveis/locatários e ciclo imobiliário. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
+   "analise_qual_id": "1420658|fr:1371696+1299421",
    "cotas": 7316171,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -12913,7 +12930,7 @@
     "duration": "3,5 anos",
     "visao": "mantemos uma visão positiva para o VRTA11, tendo em vista sua carteira de crédito pulverizada em diversos setores e devedores com boa estrutura de garantias. Além disso, sua estratégia de alocação em CRIs indexados à inflação permite à gestão destravar ganhos adicionais por meio do giro das posições."
    },
-   "sinais_id": "1388624|fr:1247523+910154"
+   "sinais_id": "1417948|fr:1247523+910154"
   },
   {
    "ticker": "VRTM11",
@@ -12949,9 +12966,9 @@
    "descricao": "Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Gerido pela Fator ORE, administrado por Fator. Patrimônio de R$ 445 mi, liquidez baixa (~R$ 0.3 mi/dia).",
    "analise": "Negocia a 0.74x o valor patrimonial — desconto de 14% frente à mediana do segmento (0.86). Dividend yield (12m) de 15.4%, acima da mediana dos pares (14.3%); supera 80% do segmento. Retorno de 13.6% em 12 meses (top 47% do segmento). Liquidez baixa (~R$ 0.3 mi/dia). Cotação a 97% da máxima de 52 semanas. Base comparativa: 16 pares do segmento Gestão ativa. Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: decisões de alocação do gestor, maior giro e volatilidade. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual": "Relatório de 31/10/2026 — Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Indicadores extraídos: distribuiu R$ 0,09; dividend yield de 1,40%. Fonte: relatório no Fundos.NET, ref. 31/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de gestão ativa/multiestratégia, com alocação dinâmica entre tijolo e papel. Indicadores extraídos: distribuiu R$ 0,08; dividend yield de 1,34%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "decisões de alocação do gestor, maior giro e volatilidade. Liquidez reduzida em bolsa. Desconto frente ao VP pode refletir percepção de risco ou de qualidade da carteira.",
-   "analise_qual_id": "1389957|fr:1021550+994754",
+   "analise_qual_id": "1417951|fr:1021550+994754",
    "cotas": 46971245,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -13102,9 +13119,9 @@
    "descricao": "Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Gerido pela V2 Investimentos, administrado por BTG Pactual. Patrimônio de R$ 189 mi, liquidez baixa (~R$ 0.1 mi/dia).",
    "analise": "Negocia a 0.86x o valor patrimonial — desconto de 3% frente à mediana do segmento (0.88). Dividend yield (12m) de 13.5%, abaixo da mediana dos pares (14.5%); supera 33% do segmento. Retorno de -2.9% em 12 meses (abaixo da mediana do segmento). Liquidez baixa (~R$ 0.1 mi/dia). Cotação a 92% da máxima de 52 semanas. Base comparativa: 65 pares do segmento Papel (CRI). Análise quantitativa automática — não é recomendação.",
    "risco": "Riscos típicos: crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual": "Relatório de 30/10/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: dividend yield de 0,99%; IPCA+8%. Fonte: relatório no Fundos.NET, ref. 30/10/2026. (Resumo automático.)",
+   "analise_qual": "Relatório de 30/11/2026 — Fundo imobiliário de papel, dedicado a Certificados de Recebíveis Imobiliários (CRI) em busca de renda mensal. Indicadores extraídos: IPCA+ 60,2%. Fonte: relatório no Fundos.NET, ref. 30/11/2026. (Resumo automático.)",
    "pontos_atencao": "crédito dos CRIs (inadimplência/PDD), marcação a mercado e oscilação de juros e indexadores (CDI/IPCA). Liquidez reduzida em bolsa.",
-   "analise_qual_id": "1397587|fr:1414596+1377517",
+   "analise_qual_id": "1418877|fr:1414596+1377517",
    "cotas": 18278958,
    "cotacao_em": "2026-12-25",
    "fatos_relevantes": [
@@ -13172,8 +13189,8 @@
      "resumo": "BTG Pactual SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com V2 RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA CNPJ nº 49.184.940/0"
     }
    ],
-   "fr_count_90d": 1,
-   "sinais_id": "1397602|fr:1326305+1244312"
+   "fr_count_90d": 0,
+   "sinais_id": "1419750|fr:1326305+1244312"
   },
   {
    "ticker": "VXXV11",
@@ -13354,7 +13371,7 @@
    "cotas": 45523076,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0,
-   "sinais_id": "1389869"
+   "sinais_id": "1419637"
   },
   {
    "ticker": "XPCI11",
@@ -13396,7 +13413,7 @@
    "cotas": 8701552,
    "cotacao_em": "2026-12-25",
    "fr_count_90d": 0,
-   "sinais_id": "1391986"
+   "sinais_id": "1419628"
   },
   {
    "ticker": "XPID11",
@@ -13497,7 +13514,7 @@
     }
    ],
    "fr_count_90d": 1,
-   "sinais_id": "1397573|fr:1389427+1263128"
+   "sinais_id": "1418865|fr:1389427+1263128"
   },
   {
    "ticker": "XPLG11",
