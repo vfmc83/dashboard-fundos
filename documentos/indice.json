@@ -92110,5 +92110,17 @@
   "dataEntrega": "28/12/2026 19:01",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1421831&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "GARE11",
+  "cnpj": "37295919000160",
+  "id": "1422045",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "28/12/2026",
+  "dataEntrega": "28/12/2026 20:10",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422045&cvm=true",
+  "arquivo": null
  }
 ]
