@@ -92122,5 +92122,41 @@
   "dataEntrega": "28/12/2026 20:10",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422045&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BBRC11",
+  "cnpj": "12681340000104",
+  "id": "1422115",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "29/12/2026",
+  "dataEntrega": "29/12/2026 08:25",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422115&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "FIIB11",
+  "cnpj": "14217108000145",
+  "id": "1422477",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "29/12/2026 14:39",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422477&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "RNGO11",
+  "cnpj": "15006286000190",
+  "id": "1422202",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "29/12/2026 09:33",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422202&cvm=true",
+  "arquivo": null
  }
 ]
