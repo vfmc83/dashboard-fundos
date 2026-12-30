@@ -92266,5 +92266,53 @@
   "dataEntrega": "29/12/2026 18:38",
   "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1423049&cvm=true",
   "arquivo": null
+ },
+ {
+  "ticker": "BTHF11",
+  "cnpj": "45188176000157",
+  "id": "1423360",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "30/12/2026",
+  "dataEntrega": "30/12/2026 09:17",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1423360&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "GCRA11",
+  "cnpj": "37037297000170",
+  "id": "1424103",
+  "categoria": "Relatórios",
+  "tipo": "Relatório Gerencial",
+  "especie": "",
+  "dataReferencia": "30/11/2026",
+  "dataEntrega": "30/12/2026 15:28",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1424103&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "HGLG11",
+  "cnpj": "11728688000147",
+  "id": "1423302",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "29/12/2026",
+  "dataEntrega": "29/12/2026 23:33",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1423302&cvm=true",
+  "arquivo": null
+ },
+ {
+  "ticker": "TRXF11",
+  "cnpj": "28548288000152",
+  "id": "1423398",
+  "categoria": "Fato Relevante",
+  "tipo": "",
+  "especie": "",
+  "dataReferencia": "30/12/2026",
+  "dataEntrega": "30/12/2026 09:40",
+  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1423398&cvm=true",
+  "arquivo": null
  }
 ]
